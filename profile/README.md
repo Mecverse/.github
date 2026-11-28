@@ -1,8 +1,15 @@
 <div align="center">
 
 <a href="https://www.mecverse.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=800&color=7C5CFF&center=true&vCenter=true&width=720&lines=Hey%2C+we're+Mecverse+%F0%9F%91%8B;One+intelligent+layer+for+your+office.;We+build+it.+We+run+it.+We+answer." alt="Mecverse" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.mecverse.com/mecversewhitenew.png">
+    <img src="https://www.mecverse.com/mecverseblacklogo.png" alt="Mecverse" width="220">
+  </picture>
 </a>
+
+<br/><br/>
+
+<img src="./banner.svg" alt="Hey, we're Mecverse — One intelligent layer for your office. — We build it. We run it. We answer." width="100%" />
 
 ### Focused software systems for operational teams
 
@@ -42,12 +49,12 @@ So we build product software with an **infrastructure mindset** — reliability,
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐧 <a href="https://flowtux.com">FlowTux</a></h3>
+      <h3><img src="https://flowtux.com/flowtux-mark-dark.svg" height="28" align="center" alt="FlowTux" />&nbsp; <a href="https://flowtux.com">FlowTux</a></h3>
       <img src="https://img.shields.io/badge/status-guided_evaluation-7C5CFF?style=flat-square" /><br/><br/>
       One queue for every internal request. Slack, Sentry and GitHub kept in sync both ways — and <b>Tux AI</b> resolves the routine tickets before anyone gets paged.
     </td>
     <td width="50%" valign="top">
-      <h3>🕒 <a href="https://workclave.com">WorkClave</a></h3>
+      <h3><img src="https://workclave.com/workclave-icon.svg" height="28" align="center" alt="WorkClave" />&nbsp; <a href="https://workclave.com">WorkClave</a></h3>
       <img src="https://img.shields.io/badge/status-live-22C55E?style=flat-square" /><br/><br/>
       Attendance that payroll actually accepts. Sessions, approval workflows for exceptions, and a payroll-ready export at the end of the month.
     </td>
