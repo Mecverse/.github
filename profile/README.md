@@ -32,7 +32,7 @@ AI products for internal support, attendance, hiring and real-time stream routin
 
 ---
 
-## 🧭 Who we are
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%237C5CFF" height="22" align="center" alt="" />&nbsp; Who we are
 
 **Mecverse Tech Solutions LLP** is a product-focused technology company building software for workflows that need control, clarity and reliability.
 
@@ -44,7 +44,7 @@ So we build product software with an **infrastructure mindset** — reliability,
 
 ---
 
-## 🚀 What we ship
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%237C5CFF" height="22" align="center" alt="" />&nbsp; What we ship
 
 <table>
   <tr>
@@ -61,12 +61,12 @@ So we build product software with an **infrastructure mindset** — reliability,
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://www.mecverse.com/products/interviewroom">InterviewRoom</a></h3>
+      <h3><img src="https://api.iconify.design/lucide/mic.svg?color=%237C5CFF" height="28" align="center" alt="" />&nbsp; <a href="https://www.mecverse.com/products/interviewroom">InterviewRoom</a></h3>
       <img src="https://img.shields.io/badge/AI--native-hiring-F59E0B?style=flat-square" /><br/><br/>
       Conversational AI interviews for candidates and hiring teams.
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://hzrelay.mecverse.com">HZRelay</a></h3>
+      <h3><img src="https://api.iconify.design/lucide/zap.svg?color=%237C5CFF" height="28" align="center" alt="" />&nbsp; <a href="https://hzrelay.mecverse.com">HZRelay</a></h3>
       <img src="https://img.shields.io/badge/status-private_preview-64748B?style=flat-square" /><br/><br/>
       Real-time stream routing for voice, tokens and webhooks — across any provider.
     </td>
@@ -74,22 +74,22 @@ So we build product software with an **infrastructure mindset** — reliability,
 </table>
 
 <details>
-<summary><b>🛠️ Plus the hands-on stuff</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/wrench.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; Plus the hands-on stuff</b></summary>
 <br/>
 
 | Service | What it means |
 |---|---|
-| 💬 **WhatsApp Business API** | Setup, Meta verification and integration — pricing published up front |
-| 🔧 **IT AMC & Repair** | Annual maintenance for laptops, desktops and printers |
-| 🪪 **Attendance Systems** | Biometric readers on the door, feeding straight into WorkClave |
-| 🖥️ **Custom PC Builds** | Office and gaming rigs, specced and assembled in-house |
-| 🤖 **Free tools** | [Website Builder](https://freewebsites.mecverse.com) · [AI Chatbots](https://aichatbot.mecverse.com) · [SEO Checker](https://seochecker.mecverse.com) · [AI Crawlability Checker](https://aicrawlcheck.mecverse.com) |
+| <img src="https://api.iconify.design/lucide/message-circle.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; **WhatsApp Business API** | Setup, Meta verification and integration — pricing published up front |
+| <img src="https://api.iconify.design/lucide/laptop.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; **IT AMC & Repair** | Annual maintenance for laptops, desktops and printers |
+| <img src="https://api.iconify.design/lucide/fingerprint.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; **Attendance Systems** | Biometric readers on the door, feeding straight into WorkClave |
+| <img src="https://api.iconify.design/lucide/cpu.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; **Custom PC Builds** | Office and gaming rigs, specced and assembled in-house |
+| <img src="https://api.iconify.design/lucide/sparkles.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; **Free tools** | [Website Builder](https://freewebsites.mecverse.com) · [AI Chatbots](https://aichatbot.mecverse.com) · [SEO Checker](https://seochecker.mecverse.com) · [AI Crawlability Checker](https://aicrawlcheck.mecverse.com) |
 
 </details>
 
 ---
 
-## ⚙️ How we build
+## <img src="https://api.iconify.design/lucide/settings-2.svg?color=%237C5CFF" height="22" align="center" alt="" />&nbsp; How we build
 
 ```yaml
 mecverse:
@@ -101,13 +101,13 @@ mecverse:
   pricing:      public         # you know the number before you call
 ```
 
-| 🎯 Product engineering | 📦 Delivery discipline | 🛡️ Reliability mindset | 🔁 Feedback loops |
+| <img src="https://api.iconify.design/lucide/target.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; Product engineering | <img src="https://api.iconify.design/lucide/package-check.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; Delivery discipline | <img src="https://api.iconify.design/lucide/shield-check.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; Reliability mindset | <img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%237C5CFF" height="18" align="center" alt="" />&nbsp; Feedback loops |
 |:--|:--|:--|:--|
 | Turning system complexity into workflows teams can actually use | Shipping paths that are reviewable and repeatable, not one-off features | Clear processes, dependable interfaces, predictable behavior | Staying close to real usage so decisions come from evidence |
 
 ---
 
-## 🤝 Work with us
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%237C5CFF" height="22" align="center" alt="" />&nbsp; Work with us
 
 <div align="center">
 
@@ -117,6 +117,6 @@ mecverse:
 [![Careers](https://img.shields.io/badge/We're_hiring-111111?style=for-the-badge&logo=rocket&logoColor=white)](https://www.mecverse.com/company/careers)
 [![Docs](https://img.shields.io/badge/Docs-334155?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.mecverse.com/documentation)
 
-<sub>© 2026 Mecverse Tech Solutions LLP · Built with care, run with discipline.</sub>
+<sub>© 2026 Mecverse · Built with care, run with discipline.</sub>
 
 </div>
