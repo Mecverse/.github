@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="80" viewBox="0 0 960 80">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#7C5CFF"/><stop offset="0.5" stop-color="#E040FB"/><stop offset="1" stop-color="#FF8A3D"/>
+<animate attributeName="x1" values="0;-0.5;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="1;1.5;1" dur="6s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<g fill="url(#g)" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="32" font-weight="700">
+<clipPath id="c0"><rect x="263.8" y="0" width="0" height="80"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.125;0.300;0.333;1" values="0;432.4;432.4;0;0"/></rect></clipPath>
+<text x="480" y="52" text-anchor="middle" clip-path="url(#c0)">Hey, we&#39;re Mecverse 👋</text>
+<clipPath id="c1"><rect x="110.2" y="0" width="0" height="80"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.333;0.458;0.633;0.666;1" values="0;0;739.6;739.6;0;0"/></rect></clipPath>
+<text x="480" y="52" text-anchor="middle" clip-path="url(#c1)">One intelligent layer for your office.</text>
+<clipPath id="c2"><rect x="148.6" y="0" width="0" height="80"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.667;0.792;0.967;1" values="0;0;662.8;662.8;0"/></rect></clipPath>
+<text x="480" y="52" text-anchor="middle" clip-path="url(#c2)">We build it. We run it. We answer.</text>
+</g></svg>
